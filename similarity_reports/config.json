@@ -1,0 +1,36 @@
+{
+  "target_vfov_deg": 50.0,
+  "exiftool": "exiftool.bat",
+  "candidate_folders": [
+    "50",
+    "100",
+    "150",
+    "200"
+  ],
+  "segmentation": {
+    "source_dir": "segment",
+    "checkpoint": "segment/model.pth",
+    "full_size": false
+  },
+  "rendering": {
+    "city": "Kaunas",
+    "geoid_file": "egm2008-5.pgm",
+    "environment_cache": "environment_cache",
+    "assets_dir": "../../data-gen"
+  },
+  "pix2pix": {
+    "checkpoint": "pix2pix/checkpoints/best.pt",
+    "img_size": 1024,
+    "amp": true,
+    "crop_input": true
+  },
+  "embedding": {
+    "checkpoint": "3d-loc/checkpoints/epoch_0030.pt",
+    "device": "auto"
+  },
+  "database": {
+    "enabled": false,
+    "embeddings_dir": "checkp",
+    "images_dir": "F:/University/PHD/code/3d-loc/grid_cell_training/data/test-inference"
+  }
+}
