@@ -97,4 +97,3 @@ python workflows/similarity_reports/run_pipeline.py "./cases/DJI_example"
 
 Use `--similarity-only` to reuse completed preprocessing, segmentation, and candidate preparation. Use `--reports-only` to rebuild PDFs from existing scores, or `--database-only` to search the configured gallery with an existing query embedding.
 
-See [Project requirements](../PROJECT_REQUIREMENTS.md) for the geographic split, sampling rules, and report requirements.
